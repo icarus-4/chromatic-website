@@ -6,6 +6,11 @@ header .wrap, main { max-width: 720px; margin: 0 auto; }
 .eyebrow { color: var(--spool); font-weight: 700; letter-spacing: 0.18em; font-size: 13px; text-transform: uppercase; }
 h1 { font-weight: 900; font-stretch: condensed; text-transform: uppercase; font-size: clamp(48px, 11vw, 92px); line-height: 0.86; margin: 10px 0 14px; letter-spacing: -0.01em; }
 header p { margin: 0; opacity: 0.92; font-size: 18px; }
+.get { display: inline-block; margin-top: 26px; padding: 15px 26px; border-radius: 999px; background: var(--spool); color: var(--ink); font-weight: 700; font-size: 17px; text-decoration: none; box-shadow: 0 10px 24px rgba(0,0,0,0.22); transition: transform 0.15s ease, box-shadow 0.15s ease; }
+.get:hover { transform: translateY(-1px); box-shadow: 0 14px 28px rgba(0,0,0,0.26); }
+.get:active { transform: translateY(1px); box-shadow: 0 6px 16px rgba(0,0,0,0.22); }
+.get:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+header .get-note { margin: 12px 0 0; font-size: 14px; opacity: 0.8; }
 .spools { display: flex; gap: 8px; margin-bottom: 18px; }
 .spools span { width: 18px; border-radius: 6px; background: repeating-linear-gradient(to bottom, currentColor 0 7px, rgba(0,0,0,0.12) 7px 9px); }
 main { padding: 36px 24px 64px; }
